@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <%- include('./partials/header.ejs') %>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign-up</title>
+</head>
+<body>
+    <%- include('./partials/nav.ejs') %>
+    <h2>Sign-Up Page</h2>
+    <div class="container mt-4">
+        <form action="/user/signup" method="post">
+            <div class="mb-3">
+            <div class="mb-3">
+                <label for="fullName" class="form-label">Full Name</label>
+                <input type="text" class="form-control" id="fullName" name="fullName">
+            </div>
+              <label for="email" class="form-label" placeholder="Enter your Email">Email address</label>
+              <input type="email" class="form-control" id="email" aria-describedby="email" name="email">
+            </div>
+            <div class="mb-3">
+              <label for="password" class="form-label">Password</label>
+              <input type="password" class="form-control" id="password" name="password">
+            </div>
+            <button type="submit" class="btn btn-primary">Submit</button>
+          </form>
+    </div>
+    <%- include('./partials/script.ejs') %>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <%- include('./partials/header.ejs') %>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Page</title>
+    <style>
+        .container {
+            width: 80%;
+            margin: auto;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            box-sizing: border-box;
+        }
+        button {
+            margin-top: 10px;
+            padding: 10px 15px;
+        }
+    </style>
+</head>
+<body>
+   <%- include('./partials/nav.ejs') %>
+   <div class="container">
+       <h2>Add New Blog</h2>
+       <form action="/blog/add-new" method="post" enctype="multipart/form-data">
+            <label for="coverImage">Cover Image: </label>
+            <input type="file" id="coverImage" name="coverImage" aria-describedby="coverImageHelp">
+
+            <label for="title">Blog Title:</label>
+            <input type="text" id="title" name="title" required placeholder="Add Your Blog Title">
+       
+           <label for="body">Blog Content:</label>
+           <textarea id="body" name="body" rows="6" required placeholder="Add Your Comment"></textarea>
+       
+           <button type="submit">Publish Blog</button>
+       </form>
+   </div>
+   <%- include('./partials/script.ejs') %>
+</body>
+</html>
+
+
+
